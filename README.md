@@ -64,7 +64,6 @@ Instead of relying only on manual interview preparation, I built this automation
 
 This project also helped me gain practical experience with API integration, automation, scheduling, data tracking, and error handling.
 
- 
 
 ## Author
 
